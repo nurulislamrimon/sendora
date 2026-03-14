@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import type { MailzioConfig, SMTPConfig } from '../core/types.js';
+import type { SendoraConfig, SMTPConfig } from '../core/types.js';
 import { ConfigurationError } from '../core/errors.js';
 
 const SMTPConfigSchema: z.ZodType<SMTPConfig> = z.object({
@@ -12,7 +12,7 @@ const SMTPConfigSchema: z.ZodType<SMTPConfig> = z.object({
   }),
 });
 
-export const MailzioConfigSchema: z.ZodType<MailzioConfig> = z
+export const SendoraConfigSchema: z.ZodType<SendoraConfig> = z
   .object({
     provider: z.enum(['smtp', 'sendgrid', 'resend', 'mailgun']),
     smtp: SMTPConfigSchema.optional(),
@@ -80,9 +80,9 @@ export const MailzioConfigSchema: z.ZodType<MailzioConfig> = z
     { message: 'SMTP configuration is required when provider is smtp' }
   );
 
-export function validateConfig(config: unknown): MailzioConfig {
+export function validateConfig(config: unknown): SendoraConfig {
   try {
-    return MailzioConfigSchema.parse(config);
+    return SendoraConfigSchema.parse(config);
   } catch (error) {
     if (error instanceof z.ZodError) {
       const errors = error.errors.map((e) => `${e.path.join('.')}: ${e.message}`);

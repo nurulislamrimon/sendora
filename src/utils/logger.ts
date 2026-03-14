@@ -1,9 +1,9 @@
 import pino, { type Logger as PinoLogger, type LoggerOptions } from 'pino';
-import type { LoggerOptions as MailzioLoggerOptions } from '../core/types.js';
+import type { LoggerOptions as SendoraLoggerOptions } from '../core/types.js';
 
 export interface Logger extends PinoLogger {}
 
-export function createLogger(options?: MailzioLoggerOptions): Logger {
+export function createLogger(options?: SendoraLoggerOptions): Logger {
   if (options?.enabled === false) {
     return pino({ enabled: false });
   }

@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  MailzioError,
+  SendoraError,
   TemplateNotFoundError,
   ProviderError,
   ConfigurationError,
@@ -9,9 +9,9 @@ import {
 } from '../src/core/errors.js';
 
 describe('Errors', () => {
-  it('MailzioError should have correct name and message', () => {
-    const error = new MailzioError('Test error');
-    expect(error.name).toBe('MailzioError');
+  it('SendoraError should have correct name and message', () => {
+    const error = new SendoraError('Test error');
+    expect(error.name).toBe('SendoraError');
     expect(error.message).toBe('Test error');
   });
 
@@ -51,7 +51,7 @@ describe('Errors', () => {
 
   it('errors should be instanceof Error', () => {
     const errors = [
-      new MailzioError('test'),
+      new SendoraError('test'),
       new TemplateNotFoundError('test'),
       new ProviderError('test'),
       new ConfigurationError('test'),
@@ -61,7 +61,7 @@ describe('Errors', () => {
 
     errors.forEach((error) => {
       expect(error).toBeInstanceOf(Error);
-      expect(error).toBeInstanceOf(MailzioError);
+      expect(error).toBeInstanceOf(SendoraError);
     });
   });
 });

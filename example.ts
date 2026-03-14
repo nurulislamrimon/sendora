@@ -1,6 +1,6 @@
-import { Mailzio } from './src/index.js';
+import { Sendora } from './src/index.js';
 
-const mail = new Mailzio({
+const mail = new Sendora({
   provider: 'smtp',
   smtp: {
     host: process.env.SMTP_HOST || 'smtp.gmail.com',

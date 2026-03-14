@@ -1,9 +1,9 @@
-# mailzio
+# sendora
 
-[![npm version](https://img.shields.io/npm/v/mailzio)](https://www.npmjs.com/package/mailzio)
-[![license](https://img.shields.io/npm/l/mailzio)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/sendora)](https://www.npmjs.com/package/sendora)
+[![license](https://img.shields.io/npm/l/sendora)](LICENSE)
 [![author](https://img.shields.io/badge/author-Nurul%20Islam%20Rimon-blue)](https://github.com/nurulislamrimon)
-[![repo](https://img.shields.io/badge/repo-github.com%2Fnurulislamrimon%2Fmailzio-lightgrey)](https://github.com/nurulislamrimon/mailzio)
+[![repo](https://img.shields.io/badge/repo-github.com%2Fnurulislamrimon%2Fsendora-lightgrey)](https://github.com/nurulislamrimon/sendora)
 
 A developer-first email service library for Node.js that simplifies sending emails with templates, multiple providers, and excellent developer experience.
 
@@ -20,15 +20,15 @@ A developer-first email service library for Node.js that simplifies sending emai
 ## Installation
 
 ```bash
-npm install mailzio
+npm install sendora
 ```
 
 ## Quick Start
 
 ```typescript
-import { Mailzio } from 'mailzio';
+import { Sendora } from 'sendora';
 
-const mail = new Mailzio({
+const mail = new Sendora({
   provider: 'smtp',
   smtp: {
     host: 'smtp.gmail.com',
@@ -55,7 +55,7 @@ await mail.send({
 ### SMTP Configuration
 
 ```typescript
-const mail = new Mailzio({
+const mail = new Sendora({
   provider: 'smtp',
   smtp: {
     host: 'smtp.gmail.com',
@@ -73,7 +73,7 @@ const mail = new Mailzio({
 ### Full Configuration Options
 
 ```typescript
-const mail = new Mailzio({
+const mail = new Sendora({
   provider: 'smtp',
   smtp: {
     host: 'smtp.gmail.com',
@@ -111,7 +111,7 @@ const mail = new Mailzio({
     prettyPrint: true,
   },
   defaultHeaders: {
-    'X-Mailer': 'Mailzio',
+    'X-Mailer': 'Sendora',
   },
 });
 ```
@@ -196,7 +196,7 @@ await mail.send({
 ### Custom Helpers
 
 ```typescript
-const mail = new Mailzio({
+const mail = new Sendora({
   provider: 'smtp',
   smtp: { /* ... */ },
   templates: {
@@ -213,7 +213,7 @@ const mail = new Mailzio({
 Enable the built-in queue for background email processing:
 
 ```typescript
-const mail = new Mailzio({
+const mail = new Sendora({
   provider: 'smtp',
   smtp: { /* ... */ },
   queue: true,
@@ -234,7 +234,7 @@ console.log(mail.getQueueSize());
 ## Logging
 
 ```typescript
-const mail = new Mailzio({
+const mail = new Sendora({
   provider: 'smtp',
   smtp: { /* ... */ },
   logger: {
@@ -250,7 +250,7 @@ Log levels: `trace`, `debug`, `info`, `warn`, `error`, `fatal`
 ## Error Handling
 
 ```typescript
-import { Mailzio, TemplateNotFoundError, ProviderError } from 'mailzio';
+import { Sendora, TemplateNotFoundError, ProviderError } from 'sendora';
 
 try {
   await mail.send({
@@ -286,9 +286,9 @@ await mail.send<WelcomeData>({
 
 ## API Reference
 
-### `new Mailzio(config)`
+### `new Sendora(config)`
 
-Creates a new Mailzio instance.
+Creates a new Sendora instance.
 
 **Parameters:**
 - `config` - Configuration object
@@ -361,8 +361,8 @@ Contributions are welcome! This project is open source and we invite developers 
 
 ```bash
 # Clone the repo
-git clone https://github.com/nurulislamrimon/mailzio.git
-cd mailzio
+git clone https://github.com/nurulislamrimon/sendora.git
+cd sendora
 
 # Install dependencies
 npm install

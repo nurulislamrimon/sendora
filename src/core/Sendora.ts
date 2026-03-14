@@ -1,5 +1,5 @@
 import type {
-  MailzioConfig,
+  SendoraConfig,
   SendEmailOptions,
   SendEmailResponse,
   EmailProvider,
@@ -13,7 +13,7 @@ import { TemplateEngine } from '../templates/templateEngine.js';
 import { QueueManager } from '../queue/queueManager.js';
 import { ConfigurationError } from './errors.js';
 
-export class Mailzio {
+export class Sendora {
   private provider: EmailProvider;
   private logger: Logger;
   private templateEngine?: TemplateEngine;
@@ -21,7 +21,7 @@ export class Mailzio {
   private defaultFrom?: string;
   private defaultHeaders: Record<string, string>;
 
-  constructor(config: MailzioConfig) {
+  constructor(config: SendoraConfig) {
     const validatedConfig = validateConfig(config);
 
     this.logger = createLogger(validatedConfig.logger);
@@ -61,10 +61,10 @@ export class Mailzio {
     if (this.templateEngine) {
       await this.templateEngine.initialize();
     }
-    this.logger.info('Mailzio initialized');
+    this.logger.info('Sendora initialized');
   }
 
-  private createProvider(config: MailzioConfig): EmailProvider {
+  private createProvider(config: SendoraConfig): EmailProvider {
     switch (config.provider) {
       case 'smtp':
         if (!config.smtp) {
@@ -150,7 +150,7 @@ export class Mailzio {
     if (this.queueManager) {
       this.queueManager.stopProcessing();
     }
-    this.logger.info('Mailzio closed');
+    this.logger.info('Sendora closed');
   }
 
   getQueueSize(): number {
@@ -171,5 +171,5 @@ export class Mailzio {
   }
 }
 
-export { MailzioConfig, SendEmailOptions, SendEmailResponse } from './types.js';
-export { MailzioError, TemplateNotFoundError, ProviderError, ConfigurationError } from './errors.js';
+export { SendoraConfig, SendEmailOptions, SendEmailResponse } from './types.js';
+export { SendoraError, TemplateNotFoundError, ProviderError, ConfigurationError } from './errors.js';

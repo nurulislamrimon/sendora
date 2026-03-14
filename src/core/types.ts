@@ -96,7 +96,7 @@ export interface LoggerOptions {
   prettyPrint?: boolean;
 }
 
-export interface MailzioConfig {
+export interface SendoraConfig {
   provider: ProviderType;
   smtp?: SMTPConfig;
   sendgrid?: SendGridConfig;

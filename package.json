@@ -1,7 +1,7 @@
 {
-  "name": "mailzio",
+  "name": "sendora",
   "version": "1.0.0",
-  "description": "A developer-first email service library for Node.js",
+  "description": "A developer-first email service library for Node.js with SMTP support, Handlebars templates, and queue management",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
@@ -36,7 +36,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nurulislamrimon/mailzio.git"
+    "url": "https://github.com/nurulislamrimon/sendora.git"
   },
   "dependencies": {
     "handlebars": "^4.7.8",

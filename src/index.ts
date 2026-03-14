@@ -1,7 +1,7 @@
-export { Mailzio } from './core/Mailzio.js';
+export { Sendora } from './core/Sendora.js';
 
 export type {
-  MailzioConfig,
+  SendoraConfig,
   ProviderType,
   SMTPConfig,
   SendGridConfig,
@@ -20,7 +20,7 @@ export type {
 } from './core/types.js';
 
 export {
-  MailzioError,
+  SendoraError,
   TemplateNotFoundError,
   ProviderError,
   ConfigurationError,
@@ -29,7 +29,7 @@ export {
 } from './core/errors.js';
 
 export { createLogger, type Logger } from './utils/logger.js';
-export { validateConfig, MailzioConfigSchema } from './utils/env.js';
+export { validateConfig, SendoraConfigSchema } from './utils/env.js';
 
 export { SMTPProvider, createSMTPProvider } from './providers/smtpProvider.js';
 export { TemplateEngine, createTemplateEngine } from './templates/templateEngine.js';
