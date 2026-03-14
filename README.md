@@ -1,5 +1,10 @@
 # mailzio
 
+[![npm version](https://img.shields.io/npm/v/mailzio)](https://www.npmjs.com/package/mailzio)
+[![license](https://img.shields.io/npm/l/mailzio)](LICENSE)
+[![author](https://img.shields.io/badge/author-Nurul%20Islam%20Rimon-blue)](https://github.com/nurulislamrimon)
+[![repo](https://img.shields.io/badge/repo-github.com%2Fnurulislamrimon%2Fmailzio-lightgrey)](https://github.com/nurulislamrimon/mailzio)
+
 A developer-first email service library for Node.js that simplifies sending emails with templates, multiple providers, and excellent developer experience.
 
 ## Features
@@ -330,4 +335,43 @@ Clears all queued emails.
 
 ## License
 
-MIT
+MIT © [Nurul Islam Rimon](https://github.com/nurulislamrimon)
+
+## Contributing
+
+Contributions are welcome! This project is open source and we invite developers to contribute.
+
+### Ways to Contribute
+
+- **Bug Reports** - Open an issue with clear steps to reproduce
+- **Feature Requests** - Suggest new features or improvements
+- **Pull Requests** - Submit patches or new features
+- **Documentation** - Improve docs, examples, or add translations
+- **Testing** - Add more test cases
+
+### Getting Started
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+### Development Setup
+
+```bash
+# Clone the repo
+git clone https://github.com/nurulislamrimon/mailzio.git
+cd mailzio
+
+# Install dependencies
+npm install
+
+# Run tests
+npm test
+
+# Build
+npm run build
+```
+
+We appreciate all contributions, no matter how small!
